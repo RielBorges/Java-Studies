@@ -1,27 +1,31 @@
+
 package Cadastro;
+
 import java.util.Scanner;
 
 public class Main {
-        public static void main(String []args){
-              
-             Scanner user = new Scanner(System.in);
 
-            System.out.println("/t====Cadastro de aluno====");
+    public static void main(String[] args) {
 
-            int escolha;
+        Scanner user = new Scanner(System.in);
 
-            do{
-                System.out.println("1 - Cadastro de Aluno");
+        System.out.println("\t==== Cadastro de aluno ====");
 
-                System.out.println("2 - Consulta de cadastros");
+        int escolha;
 
-                System.out.println("0 - Finalizar programa");
-                
-                escolha = user.nextInt();
-                Cadastro.cadastrar(escolha,user);
-              
-            }while(escolha != 0);
-        }
-        
+        do {
+
+            System.out.println("\n1 - Cadastro de Aluno");
+            System.out.println("2 - Consulta de cadastros");
+            System.out.println("0 - Finalizar programa");
+
+            System.out.print("\nEscolha uma opção: ");
+            escolha = user.nextInt();
+
+            Cadastro.cadastrar(escolha, user);
+
+        } while (escolha != 0);
+
+        user.close();
     }
-
+}
